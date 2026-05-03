@@ -2,4 +2,3 @@ address:
 street:
 city:
 name:
-family name:
